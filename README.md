@@ -12,7 +12,7 @@
 
 ### 📈 Stats
 <!-- github-profile-summary-cards -->
-<p align="center">
+
 ![](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=SethWoodworths&theme=discord_old_blurple&animation=sequence&duration=10)
-</p>
+
 
